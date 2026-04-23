@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.token_seed
+.token_seed.lock
+.vscode/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+postgres_data/
+buildx/
